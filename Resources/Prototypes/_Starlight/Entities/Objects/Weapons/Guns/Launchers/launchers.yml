@@ -193,3 +193,59 @@
     - type: Construction
       graph: GrappleGunImprovised
       node: ImprovisedGrappleGun
+
+
+- type: entity
+  parent: [BaseItem, BaseXenoborgContraband]
+  id: WeaponSlicer
+  name: slicer
+  description: A strange gun that shoots tiles. Shoot them with the floor!
+  components:
+  - type: Appearance
+  - type: Sprite
+    sprite: _Starlight/Objects/Weapons/Guns/Launchers/slicer.rsi
+    layers:
+    - state: base
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: mag-0
+      map: [ "enum.GunVisualLayers.Mag" ]
+  - type: MultiHandedItem
+  - type: MagazineVisuals
+    magState: mag
+    steps: 3
+    zeroVisible: true
+  - type: Item
+    size: Ginormous
+  - type: ClothingSpeedModifier
+    walkModifier: .8
+    sprintModifier: .8
+  - type: HeldSpeedModifier
+    walkModifier: .8
+    sprintModifier: .8
+  - type: AmmoCounter
+  - type: Gun
+    fireRate: 1
+    projectileSpeed: 30
+    maxAngle: 45
+    minAngle: 10
+    selectedMode: SemiAuto
+    availableModes:
+    - SemiAuto
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/magnetic_shot.ogg
+    soundEmpty:
+      path: /Audio/Weapons/Guns/Empty/empty_beep.ogg
+  - type: BallisticAmmoInteractLoader
+  - type: BallisticAmmoProvider
+    whitelist:
+      tags:
+      - SawBlade
+    capacity: 10
+    soundInsert:
+      path: /Audio/_Starlight/Weapons/Guns/MagIn/tile_load.ogg # Starlight, can't use NC sounds
+  - type: ContainerContainer
+    containers:
+      ballistic-ammo: !type:Container
+        ents: []
+  - type: StaticPrice
+    price: 500

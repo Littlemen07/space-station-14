@@ -129,6 +129,9 @@
   id: ShellShotgunToz
 
 - type: Tag
+  id: SawBlade
+
+- type: Tag
   id: SpeedLoader48Rifle
 
 - type: Tag
