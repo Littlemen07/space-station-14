@@ -273,6 +273,14 @@
     Cloth: 20
     CrushedPhosphorus: 1500
 
+- type: latheRecipe
+  id: SawBladetider
+  result: AmmoSawBlade
+  completetime: 6
+  materials:
+    Steel: 200
+
+
 # MAKESHIFT MODULES
 - type: latheRecipe
   id: BorgModuleMakeshiftKnifeTA
