@@ -199,7 +199,7 @@
   parent: [BaseItem, BaseMajorContraband ]
   id: WeaponSlicer
   name: slicer
-  description: A particulary well built saw blades launcher made for pest slaying. Likely very illegal.
+  description: A makeshift saw blade launcher for when you need to deal with really big pests. What it lacks in accuracy it makes up for in laceration.
   components:
   - type: Appearance
   - type: Sprite
