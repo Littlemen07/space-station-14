@@ -5,10 +5,10 @@
   description: A steel rotary blade for heavy duty cutting..... do we even still use those?
   components:
   - type: Item
-    size: Small
+    size: Normal
   - type: Sprite
     sprite: _Starlight/Objects/Weapons/Guns/Projectiles/projectiles.rsi
-    state: sawdisk
+    state: sawblade
   - type: Fixtures
     fixtures:
       fix1:
@@ -41,3 +41,6 @@
     damage:
       types:
         Slash: 20
+  - type: Stack
+    stackType: SawBlade
+    count: 5
