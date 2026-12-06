@@ -197,7 +197,7 @@
 
 - type: entity
   parent: [BaseItem, BaseMajorContraband ]
-  id: WeaponSlicer
+  id: WeaponMakeshiftSlicer
   name: slicer
   description: A makeshift saw blade launcher for when you need to deal with really big pests. What it lacks in accuracy it makes up for in laceration.
   components:
@@ -254,3 +254,6 @@
         ents: []
   - type: StaticPrice
     price: 500
+  - type: Construction
+    graph: WeaponSlicerGraph
+    node: slicer

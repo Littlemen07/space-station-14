@@ -561,3 +561,12 @@
   targetNode: hardsuitGoliathMining
   category: construction-category-clothing
   objectType: Item
+
+- type: construction
+  id: WeaponSlicerGraph
+  graph: SlicerGraph
+  startNode: start
+  targetNode: slicer
+  category: construction-category-weapons
+  objectType: Item
+  description: crafting-menu-text-slicer

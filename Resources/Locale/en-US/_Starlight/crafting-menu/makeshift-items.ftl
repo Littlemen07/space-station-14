@@ -222,3 +222,6 @@ construction-graph-tag-holoprojector = any holoprojector
 crafting-menu-name-molo = molotov cocktail
 crafting-menu-text-molo = a timeless classic for any malcontent, anarchy in the palm of your hand.
 construction-graph-tag-drink-bottle = any large glass bottle
+
+crafting-menu-text-slicer = A makeshift saw blade launcher.
+construction-graph-oxytank = any gas tank.
