@@ -196,10 +196,10 @@
 
 
 - type: entity
-  parent: [BaseItem, BaseXenoborgContraband]
+  parent: [BaseItem, BaseMajorContraband ]
   id: WeaponSlicer
   name: slicer
-  description: A strange gun that shoots tiles. Shoot them with the floor!
+  description: A particulary well built saw blades launcher made for pest slaying. Likely very illegal.
   components:
   - type: Appearance
   - type: Sprite
@@ -209,6 +209,11 @@
       map: [ "enum.GunVisualLayers.Base" ]
     - state: mag-0
       map: [ "enum.GunVisualLayers.Mag" ]
+  - type: Clothing
+    sprite: _Starlight/Objects/Weapons/Guns/Launchers/slicer.rsi
+    slots:
+    - Back
+    - suitStorage
   - type: MultiHandedItem
   - type: MagazineVisuals
     magState: mag
@@ -226,7 +231,7 @@
   - type: Gun
     fireRate: 1
     projectileSpeed: 30
-    maxAngle: 45
+    maxAngle: 35
     minAngle: 10
     selectedMode: SemiAuto
     availableModes:
